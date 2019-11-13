@@ -7,7 +7,8 @@
 
 1. As a renter i want a location based system so that i can search by location easily.
 2. ### EPIC:
-         As a renter i want a notification system to inform me about the availability of my preferable room.
+         As a renter i want a notification system to inform me about the availability of
+         my preferable room.
                ###  STORY 1:
                   As a renter the system must provide me a choice of list of my required type 
                 of home so that i can choose 
