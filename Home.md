@@ -9,7 +9,8 @@
 2. ### EPIC:
          As a renter i want a notification system to inform me about the availability of my preferable room.
                ###  STORY 1:
-                  As a renter the system must provide me a choice of list of my required type of home so that i can choose 
+                  As a renter the system must provide me a choice of list of my required type 
+                of home so that i can choose 
                   several home and sort them from most preferable to least preferable.
 
                ### STORY 2:
