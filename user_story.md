@@ -42,7 +42,8 @@
 
 # BOTH FROM OWNER AND TENANT SIDE:
 ### 1. EPIC
-    As a user i want a low cost system so that i need not to worry about high additional charges.
+    As a user i want a low cost system so that i need not to worry about high additional 
+     charges.
 
       STORY 1: As a user i wish to have no subscription charges.
 
