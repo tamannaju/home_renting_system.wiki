@@ -31,3 +31,10 @@
 
 7.As a renter i want an automatic update info system so that i will not need to update the system every time i am using the system.
 
+
+# OWNER SIDE:
+1. As a owner i want to give advertisement of my home.
+
+2. As a owner i want an easy communication system to conduct with customer easily.
+
+3. As a owner i want a review rating system to assure the quality of my house.
