@@ -21,8 +21,10 @@
 
 3. As a renter i want versatility in my action so that i can perform many action such as booking , request, pay out, 
   search by one account.
+
 4. As a renter i want a more decorated system that will make my search and inquiry operation easy , efficient and 
    reliable.
+
 5.As a renter i want a system for home renting that can save my time.
 
  6. As a renter i want a review or comment section to express my personal experience and opinion about any apartment registered on the software system. 
