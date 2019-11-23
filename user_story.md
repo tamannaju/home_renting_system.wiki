@@ -15,6 +15,13 @@
                   type of home so that i can choose 
                   several home and sort them from most preferable to least preferable.
 
+                  ### Confirmation/Acceptance:
+                  * renters need to be registered in the system and must be a valid user
+                  * needs to store a documentation of choice list for each user in 
+                     the database.       
+                  * any time renter can make changes in his choice list
+                  * 
+
                 ### STORY 2:
                   As a renter the system will notify me my most preferable home is available.
 
