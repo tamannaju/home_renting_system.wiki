@@ -7,8 +7,9 @@
 
 1. As a renter i want a location based system so that i can search by location easily.
        ### Confirmation/Acceptance:
-          1. Needs to add place from the drop down list.
+          1. Search option for searching preferable place.
           2. If user search for any non-registered place then show an error massage.
+          3. Needs to add place from the drop down list as a choice list.
 2. ### EPIC:
          As a renter i want a notification system to inform me about the availability of
          my preferable room.
@@ -30,7 +31,11 @@
 
 3. As a renter i want versatility in my action so that i can perform many action such as booking , request, pay out, 
   search by one account.
-
+       ## Confirmation/Acceptance: 
+            * Connect and link mail account , back account, credit card all together against each user.
+            * If the user do not have enough money in his registered account have the options to pay through 
+              another account
+           
 4. As a renter i want a more decorated system that will make my search and inquiry operation easy , efficient and 
    reliable.
 
