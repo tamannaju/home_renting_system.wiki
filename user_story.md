@@ -6,7 +6,9 @@
 
 
 1. As a renter i want a location based system so that i can search by location easily.
-
+       ### Confirmation/Acceptance:
+          1. Needs to add place from the drop down list.
+          2. If user search for any non-registered place then show an error massage.
 2. ### EPIC:
          As a renter i want a notification system to inform me about the availability of
          my preferable room.
@@ -20,7 +22,7 @@
                   * needs to store a documentation of choice list for each user in 
                      the database.       
                   * any time renter can make changes in his choice list
-                  * 
+                   
 
                 ### STORY 2:
                   As a renter the system will notify me my most preferable home is available.
